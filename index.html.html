@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Five Nights at Freddy's</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b0b0b;
+    color: #fff;
+  }
+
+  header {
+    background-color: #2b0000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffcc00;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background 0.3s;
+  }
+
+  nav a:hover {
+    background: #430000;
+  }
+
+  nav a.active {
+    background: #ffcc00;
+    color: #111;
+  }
+
+  section {
+    display: none;
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    background: #111;
+    border-radius: 10px;
+    margin-top: 40px;
+  }
+
+  section.active {
+    display: block;
+  }
+
+  h1 {
+    color: #ffcc00;
+    text-align: center;
+  }
+
+  .character {
+    background: #1b1b1b;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 6px;
+  }
+
+  footer {
+    text-align: center;
+    margin: 40px 0;
+    color: #999;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Five Nights at Freddy's</div>
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#characters">Characters</a>
+    <a href="#ratings">Ratings</a>
+    <a href="#chapters">Chapters</a>
+  </nav>
+</header>
+
+<section id="home" class="active">
+  <h1>Welcome to Freddy Fazbear's Pizza🍕</h1>
+  <p>Can you survive the Night? Use the button above to explore and see what happens.</p>
+</section>
+
+<section id="characters">
+  <h1>Characters</h1>
+  <div class="character">
+    <img src="fnaf.jpg" width="50%" height="60%"alt="Picture">
+    <br>
+<a href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fopen.spotify.com%2Fartist%2F2F6Xce4W0tlFV63mCo4567&psig=AOvVaw1D17bp_MrxovQCyaZ_045F&ust=1761179230096000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJD_w4TGtpADFQAAAAAdAAAAABAE">Picture Source </a>
+    <h3>Freddy Fazbear</h3>
+    <p>The main mascot of the restaurant. Friendly by day, frightening by night.</p>
+    <p><strong>Owner: </strong><a href="https://freddy-fazbears-pizza.fandom.com/wiki/Fazbear_Entertainment,_Inc.">Fazbear Entertainment, Inc.</a>
+      <p><strong>Creation Date: </strong>1970s (Estimated)</p>
+  </div>
+  <div class="character">
+    <img src="bonnie.jpg" width="30%" height="20%" alt="Picture">
+    <br>
+    <a href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2Fbonnie-show-five-nights-at-freddys--474074298288244538%2F&psig=AOvVaw3zAPC30OqNKPZe_M8i2iPV&ust=1761180517799000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLDlgpHLtpADFQAAAAAdAAAAABAE">Picture Source here </a>
+    <h3>Bonnie the Rabbit</h3>
+    <p>A guitar-playing animatronic known for sneaking down hallways.</p>
+    <p><strong>Owner: </strong><a href="https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit">Fazbear Entertainment, Inc.</a>
+      <p><strong>Creation Date: </strong>1970s (Estimated)</p>
+  </div>
+  <div class="character">
+    <img src="chicken.jpg" width="50%" height="60%" alt="Picture">
+    <br> 
+    <a href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.reddit.com%2Fr%2Ffivenightsatfreddys%2Fcomments%2Ftqkybx%2Fwhy_is_the_original_chica_so_different_to%2F&psig=AOvVaw2OF59fSuplyPXXV2SDrNV3&ust=1761181751694000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCPD57rnPtpADFQAAAAAdAAAAABAE">Picture Source</a>
+    <h3>Chica the Chicken</h3>
+    <p>Often seen holding her cupcake. Don’t let her friendly look fool you!</p>
+    <p><strong>Owner: </strong><a href="https://freddy-fazbears-pizza.fandom.com/wiki/Chica_the_Chicken">Fazber Entertainment, Inc</a>
+      <p><strong>Creation Date:</strong>1970s (Estimated)</p>
+  </div>
+  <div class="character">
+     <img src="fox.jpg" width="30%" height="40%" alt="Picture">
+    <br> 
+    <a href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.reddit.com%2Fr%2Ffivenightsatfreddys%2Fcomments%2F1dh3jna%2Fwhat_is_your_opinion_on_foxy%2F&psig=AOvVaw1rsR2BDF5y47lvzkZsDduc&ust=1761182231370000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNCZpZvRtpADFQAAAAAdAAAAABAE">Picture Source</a>
+    <h3>Foxy the Pirate</h3>
+    <p>Hidden in Pirate Cove, Foxy is fast, unpredictable, and terrifying.</p> 
+    <p><strong>Owner: </strong><a href="https://freddy-fazbears-pizza.fandom.com/wiki/Foxy_the_Pirate">Fazber Entertainment, Inc</a>
+      <p><strong>Creation Date:</strong>1970s (Estimated)</p>
+  </div>
+</section>
+
+<section id="ratings">
+  <h1>Ratings</h1>
+  <h2> My personal Experience :></h2>
+  <p><strong>Gameplay:</strong> ⭐⭐⭐⭐⭐ (5/5)</p>
+  <p><strong>Story:</strong> ⭐⭐⭐⭐⭐ (5/5)</p>
+  <p><strong>Scare Factor:</strong> ⭐⭐⭐⭐⭐ (5/5)</p>
+  <p>Do you have the courage to survive the night?😈</p>
+  <p> 
+</section>
+
+<section id="chapters">
+  <h1>Chapters</h1>
+  <h3>Night 1: The Beginning</h3>
+  <p>It starts as a normal night... until you check the cameras.</p>
+  <h3>Night 2: Footsteps</h3>
+  <p>Someone—or something—is getting closer.</p>
+  <h3>Night 3: Panic</h3>
+  <p>The power runs low, the tension rises, and the animatronics are near.</p>
+  <h3>Night 4: The Truth</h3>
+  <p>The mystery of the pizzeria slowly reveals itself.</p>
+</section>
+
+<footer>
+  Made by You • Works offline • All in one HTML file
+</footer>
+
+<script>
+  // Switch pages
+  const links = document.querySelectorAll("nav a");
+  const sections = document.querySelectorAll("section");
+
+  links.forEach(link => {
+    link.addEventListener("click", e => {
+      e.preventDefault();
+
+      // Remove active classes
+      links.forEach(l => l.classList.remove("active"));
+      sections.forEach(s => s.classList.remove("active"));
+
+      // Add active to current
+      link.classList.add("active");
+      const id = link.getAttribute("href").substring(1);
+      document.getElementById(id).classList.add("active");
+    });
+  });
+</script>
+
+</body>
+</html>
